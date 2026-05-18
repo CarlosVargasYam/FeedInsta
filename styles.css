@@ -9,7 +9,7 @@ div.post img{
     width: 600px;
 }
 
-div.container1 {
+.container1, .container2, .container3 {
 display: grid;
     width: 600px;
     margin: auto;
@@ -17,5 +17,12 @@ display: grid;
 }
 
 h1 { text-align: center;}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px 20px;
+}
 
 
