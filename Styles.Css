@@ -1,0 +1,21 @@
+body{  background-color: gray;}
+header {background-color: white}
+.post {background-color: white; }
+div.post {
+    margin-top: 30px;
+}
+div.post img{
+    margin-top: 20px;
+    width: 600px;
+}
+
+div.container1 {
+display: grid;
+    width: 600px;
+    margin: auto;
+    
+}
+
+h1 { text-align: center;}
+
+
